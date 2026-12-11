@@ -1,3 +1,17 @@
-data/
-.DS_Store
+# Données brutes - seul le sous-ensemble de test est versionné
+data/*
+!data/test/
+
+# Consigne du devoir 3
+consigne/
+
+# Fichiers intermédiaires de rMVP (.bin, .desc, etc.) - régénérables
+output/
+
+# R / RStudio
 .Rhistory
+.RData
+.Rproj.user/
+
+# macOS
+.DS_Store
