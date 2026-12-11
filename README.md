@@ -9,6 +9,7 @@ Fixation in African Soybean »*.
 
 ```
 ├── README.md
+├── run_all.R                # exécute toutes les étapes dans l'ordre
 ├── scripts/
 │   ├── 00_install.R         # installation des paquets
 │   ├── 01_prepare_data.R    # formatage + données de test
