@@ -31,7 +31,7 @@ Guide étape par étape pour réaliser une analyse d'association pangénomique (
    R --version
    ```
 
-> Tous les scripts utilisent des chemins relatifs et doivent donc toujours être lancés depuis la **racine du dépôt**.
+> Tous les scripts doivent être lancés depuis la **racine du dépôt**.
 
 ## 1. Données
 
@@ -41,8 +41,7 @@ Il suffit pour exécuter toute l'analyse, sans rien télécharger.
 
 Les données complètes sont disponibles sur
 [Figshare](https://figshare.com/projects/Genome-Wide_Association_Analyses_Reveal_the_Genetic_Basis_of_Symbiotic_Nitrogen_Fixation_in_African_Soybean/65885).
-Elles ne sont nécessaires que pour recréer le jeu de test ou en créer un autre
-(autre trait ou autre chromosome, voir section 3.1). Il faut alors placer ces
+Elles ne sont nécessaires que pour analyser un autre trait ou un autre chromosome, voir section 3.1). Il faut alors placer ces
 deux fichiers dans `data/` :
 
 | Fichier | Contenu |
