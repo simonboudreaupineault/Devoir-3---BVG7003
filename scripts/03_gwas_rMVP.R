@@ -8,7 +8,6 @@
 #             pvalues.csv                  p-value de chaque SNP, par modèle
 #             manhattan.jpg                graphique de Manhattan (3 modèles)
 #             qqplot.jpg                   graphique QQ (3 modèles)
-#             phenotype_distribution.jpg   distribution du phénotype
 #
 # À lancer depuis la racine du dépôt.
 
@@ -90,7 +89,6 @@ for (trait in traits) {
     file.type = "jpg",
     outpath   = dossier
   )
-  MVP.Hist(phe[, c("Taxa", trait)], file.type = "jpg", outpath = dossier)
 
   # rMVP produit des noms de fichiers peu lisibles : on garde les graphiques
   # utiles sous un nom simple et on supprime les autres.
@@ -99,8 +97,6 @@ for (trait in traits) {
               file.path(dossier, "manhattan.jpg"))
   file.rename(grep("Multraits-QQplot", fichiers, value = TRUE),
               file.path(dossier, "qqplot.jpg"))
-  file.rename(grep("Phe_Dist", fichiers, value = TRUE),
-              file.path(dossier, "phenotype_distribution.jpg"))
   file.remove(list.files(dossier, pattern = "Multra", full.names = TRUE))
 }
 

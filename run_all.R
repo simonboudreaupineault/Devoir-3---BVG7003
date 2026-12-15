@@ -12,7 +12,8 @@ etapes <- c(
   "scripts/01_prepare_data.R",
   "scripts/02_qc.R",
   "scripts/03_gwas_rMVP.R",
-  "scripts/04_interpretation.R"
+  "scripts/04_interpretation.R",
+  "scripts/05_candidate_genes.R"
 )
 
 # Sans les données brutes de Figshare, on saute l'étape 01 et on part
