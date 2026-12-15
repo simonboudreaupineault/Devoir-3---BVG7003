@@ -15,6 +15,13 @@ etapes <- c(
   "scripts/04_interpretation.R"
 )
 
+# Sans les données brutes de Figshare, on saute l'étape 01 et on part
+# directement des données de test incluses dans data/test/.
+if (!file.exists("data/African_SNPs.hmp.txt")) {
+  message("Données brutes absentes : étape 01 sautée, utilisation de data/test/")
+  etapes <- setdiff(etapes, "scripts/01_prepare_data.R")
+}
+
 for (s in etapes) {
   message("\n========== ", s, " ==========")
   source(s, echo = FALSE)

@@ -1,10 +1,12 @@
 # =============================================================================
 # 00_install.R - Installation des paquets nécessaires
 # =============================================================================
-# À exécuter une seule fois. Prérequis : R (>= 4.0) et RStudio installés
-# (voir README.md, section « Installation »).
+# À exécuter une seule fois. Prérequis : R installé (voir README.md).
+#
+#   rMVP       : analyse GWAS (installe aussi bigmemory, utilisé par rMVP)
+#   data.table : lecture et écriture rapide des gros fichiers texte
 
-pkgs <- c("rMVP", "data.table", "dplyr", "ggplot2")
+pkgs <- c("rMVP", "data.table")
 
 manquants <- pkgs[!pkgs %in% rownames(installed.packages())]
 if (length(manquants) > 0) {

@@ -1,0 +1,5 @@
+etape	n_snp
+Départ	3760
+Manquants > 20 %	0
+MAF < 0.05	-2438
+Conservés	1322
